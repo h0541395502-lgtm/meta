@@ -1,0 +1,10 @@
+{
+  "alerts": [],
+  "events": [],
+  "watchlists": [],
+  "summaries": [],
+  "status": {
+    "last_alert_scan_at": 1773239933,
+    "last_summary_check_at": 1773239933
+  }
+}
